@@ -17,7 +17,7 @@ El proyecto está constituido por los siguientes ficheros:
 ### jvallalta_TD_Practica1.pdf
 Contiene la contestación a las preguntas formuladas en la práctica y el nombre de los integrantes del grupo.
 
-### librosFisicaAmazon.py
+### librosFisicaAmazon.ipynb
 Contiene el código del scraper.
 
 ### librosFisicaAmazon.csv
