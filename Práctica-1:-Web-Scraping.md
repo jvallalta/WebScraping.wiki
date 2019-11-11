@@ -11,7 +11,7 @@ Esta práctica ha sido realizada por Juan Francisco Vallalta Rueda.
 
 El proyecto está constituido por los siguientes ficheros:
 * jvallalta_TD_Practica1.pdf
-* librosFisicaAmazon.py
+* librosFisicaAmazon.ipynb
 * librosFisicaAmazon.csv
 
 ### jvallalta_TD_Practica1.pdf
